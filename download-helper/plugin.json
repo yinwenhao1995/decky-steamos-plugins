@@ -1,0 +1,11 @@
+{
+  "name": "Download Helper",
+  "author": "dsh-go",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["downloads", "queue"],
+    "description": "在 Steam 下载页加全部开始/暂停/移除按钮，支持下载完成通知与自动睡眠",
+    "image": ""
+  }
+}

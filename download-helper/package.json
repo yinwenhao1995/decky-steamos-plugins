@@ -1,0 +1,6 @@
+{
+  "name": "download-helper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Steam 下载页增强：批量开始/暂停/移除 + 下载完成通知与自动睡眠"
+}
